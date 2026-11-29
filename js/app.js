@@ -4943,6 +4943,756 @@
     "dari": "کود کیمیا",
     "translit": "kūd-e kīmiyā",
     "ru": "химические удобрения"
+  },
+  {
+    "dari": "کارگر",
+    "translit": "kargar",
+    "ru": "рабочий"
+  },
+  {
+    "dari": "باسواد",
+    "translit": "bāsawād",
+    "ru": "грамотный, образованный"
+  },
+  {
+    "dari": "مصروفیت",
+    "translit": "masrufeyyat",
+    "ru": ""
+  },
+  {
+    "dari": "بلادرنگ",
+    "translit": "belādarang",
+    "ru": "немедленно"
+  },
+  {
+    "dari": "کار",
+    "translit": "kār",
+    "ru": "работа"
+  },
+  {
+    "dari": "دانش",
+    "translit": "dāneš",
+    "ru": "знание"
+  },
+  {
+    "dari": "دانشمند",
+    "translit": "dānešmand",
+    "ru": "учёный"
+  },
+  {
+    "dari": "سرحد",
+    "translit": "sarhadd",
+    "ru": "граница"
+  },
+  {
+    "dari": "همسرحد",
+    "translit": "hamsarhadd",
+    "ru": ""
+  },
+  {
+    "dari": "خداحافظ",
+    "translit": "xodā hāfez",
+    "ru": "до свидания"
+  },
+  {
+    "dari": "خداحافظی",
+    "translit": "xodā hāfezi",
+    "ru": "прощание"
+  },
+  {
+    "dari": "بروت",
+    "translit": "borut",
+    "ru": "усы"
+  },
+  {
+    "dari": "بروتی",
+    "translit": "boruti",
+    "ru": "усатый"
+  },
+  {
+    "dari": "دل",
+    "translit": "del",
+    "ru": "сердце"
+  },
+  {
+    "dari": "دلیر",
+    "translit": "delēr",
+    "ru": "храбрый"
+  },
+  {
+    "dari": "انکشاف",
+    "translit": "enkešāf",
+    "ru": "развитие"
+  },
+  {
+    "dari": "پلان انکشافی",
+    "translit": "plān-e enkešāfi",
+    "ru": "план развития"
+  },
+  {
+    "dari": "رادیو",
+    "translit": "rādyō",
+    "ru": "радио"
+  },
+  {
+    "dari": "پروگرام رادیویی",
+    "translit": "porāgrām-e rādyōyi",
+    "ru": "радиопередача"
+  },
+  {
+    "dari": "تولد",
+    "translit": "tawallod",
+    "ru": "рождение"
+  },
+  {
+    "dari": "روز تولد",
+    "translit": "rōz-e tawallodi",
+    "ru": "день рождения"
+  },
+  {
+    "dari": "شمال",
+    "translit": "šamāl",
+    "ru": "север"
+  },
+  {
+    "dari": "شمالی",
+    "translit": "šamāli",
+    "ru": "северный"
+  },
+  {
+    "dari": "انسان",
+    "translit": "ensān",
+    "ru": "человек"
+  },
+  {
+    "dari": "انسانی",
+    "translit": "ensāni",
+    "ru": "человеческий"
+  },
+  {
+    "dari": "سیاست",
+    "translit": "seyāsat",
+    "ru": "политика"
+  },
+  {
+    "dari": "سیاسی",
+    "translit": "seyāsi",
+    "ru": "политический"
+  },
+  {
+    "dari": "طبیعت",
+    "translit": "tabi'at",
+    "ru": "природа"
+  },
+  {
+    "dari": "طبیعی",
+    "translit": "tabi'i",
+    "ru": "природный, естественный"
+  },
+  {
+    "dari": "اضافه",
+    "translit": "ezāfa",
+    "ru": "прибавление, добавление"
+  },
+  {
+    "dari": "اضافی",
+    "translit": "ezāfi",
+    "ru": "дополнительный"
+  },
+  {
+    "dari": "ده",
+    "translit": "deh",
+    "ru": "деревня"
+  },
+  {
+    "dari": "دهاتی",
+    "translit": "dehāti",
+    "ru": "деревенский"
+  },
+  {
+    "dari": "طبقه",
+    "translit": "tabaqa",
+    "ru": "класс (социальный)"
+  },
+  {
+    "dari": "طبقاتی",
+    "translit": "tabaqāti",
+    "ru": "классовый"
+  },
+  {
+    "dari": "تعمیر",
+    "translit": "ta'mir",
+    "ru": "постройка, строительство"
+  },
+  {
+    "dari": "تعمیراتی",
+    "translit": "ta'mirāti",
+    "ru": "строительный"
+  },
+  {
+    "dari": "توده",
+    "translit": "tōda",
+    "ru": "масса"
+  },
+  {
+    "dari": "تودهای",
+    "translit": "tōdayi",
+    "ru": "массовый"
+  },
+  {
+    "dari": "هفته",
+    "translit": "hafta",
+    "ru": "неделя"
+  },
+  {
+    "dari": "هفتگی",
+    "translit": "haftagi",
+    "ru": "недельный, еженедельный"
+  },
+  {
+    "dari": "عنعنه",
+    "translit": "'an'ana",
+    "ru": "традиция"
+  },
+  {
+    "dari": "عنعنوی",
+    "translit": "'an'anawi",
+    "ru": "традиционный"
+  },
+  {
+    "dari": "دریا",
+    "translit": "daryā",
+    "ru": "река; море"
+  },
+  {
+    "dari": "دریایی",
+    "translit": "daryāyi",
+    "ru": "речной"
+  },
+  {
+    "dari": "شورا",
+    "translit": "šōrā",
+    "ru": "совет"
+  },
+  {
+    "dari": "شوروی",
+    "translit": "šōrawi",
+    "ru": "советский"
+  },
+  {
+    "dari": "کیمیا",
+    "translit": "kimyā",
+    "ru": "химия"
+  },
+  {
+    "dari": "کیمیاوی",
+    "translit": "kimyāwi",
+    "ru": "химический"
+  },
+  {
+    "dari": "قوطی",
+    "translit": "quti",
+    "ru": "банка"
+  },
+  {
+    "dari": "قوطیگی",
+    "translit": "qutigi",
+    "ru": "баночный, расфасованный в банках"
+  },
+  {
+    "dari": "معنی",
+    "translit": "ma'ni",
+    "ru": "смысл, значение"
+  },
+  {
+    "dari": "معنوی",
+    "translit": "ma'nawi",
+    "ru": "смысловой, духовный"
+  },
+  {
+    "dari": "زیر زمین",
+    "translit": "zēr-e zamin",
+    "ru": "под землёй"
+  },
+  {
+    "dari": "زیرزمینی",
+    "translit": "zērzamini",
+    "ru": "подземный"
+  },
+  {
+    "dari": "سر میز",
+    "translit": "sar-e mēz",
+    "ru": "на столе"
+  },
+  {
+    "dari": "سرمیزی",
+    "translit": "sarmēzi",
+    "ru": "настольный"
+  },
+  {
+    "dari": "مرد",
+    "translit": "mard",
+    "ru": "мужчина"
+  },
+  {
+    "dari": "مردانه",
+    "translit": "mardāna",
+    "ru": "мужской"
+  },
+  {
+    "dari": "دوست",
+    "translit": "dōst",
+    "ru": "друг"
+  },
+  {
+    "dari": "دوستانه",
+    "translit": "dōstāna",
+    "ru": "дружеский, по-дружески"
+  },
+  {
+    "dari": "روز",
+    "translit": "rōz",
+    "ru": "день"
+  },
+  {
+    "dari": "روزانه",
+    "translit": "rōzāna",
+    "ru": "ежедневный"
+  },
+  {
+    "dari": "بچه",
+    "translit": "bačča",
+    "ru": "мальчик; ребёнок"
+  },
+  {
+    "dari": "بچگانه",
+    "translit": "baččagāna",
+    "ru": "мальчишеский"
+  },
+  {
+    "dari": "عامی",
+    "translit": "'āmmi",
+    "ru": "простолюдин"
+  },
+  {
+    "dari": "عامیانه",
+    "translit": "'āmmeyāna",
+    "ru": "простонародный"
+  },
+  {
+    "dari": "جنگجو",
+    "translit": "jangjō",
+    "ru": "воин"
+  },
+  {
+    "dari": "جنگجویانه",
+    "translit": "jangjōyāna",
+    "ru": "воинственный"
+  },
+  {
+    "dari": "جادو",
+    "translit": "jādu",
+    "ru": "волшебство"
+  },
+  {
+    "dari": "جادوانه",
+    "translit": "jādowāna",
+    "ru": "волшебный"
+  },
+  {
+    "dari": "آتش",
+    "translit": "ātaš",
+    "ru": "огонь"
+  },
+  {
+    "dari": "آتشین",
+    "translit": "ātašin",
+    "ru": "пламенный, огненный"
+  },
+  {
+    "dari": "سفال",
+    "translit": "safāl",
+    "ru": "обожжённая глина"
+  },
+  {
+    "dari": "سفالین",
+    "translit": "safālin",
+    "ru": "глиняный"
+  },
+  {
+    "dari": "آهن",
+    "translit": "āhan",
+    "ru": "железо"
+  },
+  {
+    "dari": "آهنین",
+    "translit": "āhanin",
+    "ru": "железный"
+  },
+  {
+    "dari": "نم",
+    "translit": "nam",
+    "ru": "сырость, влага"
+  },
+  {
+    "dari": "نمناک",
+    "translit": "namnāk",
+    "ru": "сырой, влажный"
+  },
+  {
+    "dari": "درد",
+    "translit": "dard",
+    "ru": "боль; горе"
+  },
+  {
+    "dari": "دردناک",
+    "translit": "dardnāk",
+    "ru": "болезненный, горестный"
+  },
+  {
+    "dari": "نیرو",
+    "translit": "nayrō",
+    "ru": "сила, мощь"
+  },
+  {
+    "dari": "نیرومند",
+    "translit": "nayrōmand",
+    "ru": "сильный, мощный"
+  },
+  {
+    "dari": "امید",
+    "translit": "omēd",
+    "ru": "надежда"
+  },
+  {
+    "dari": "امیدوار",
+    "translit": "omēdwār",
+    "ru": "надеющийся"
+  },
+  {
+    "dari": "سوگ",
+    "translit": "sōg",
+    "ru": "печаль, траур"
+  },
+  {
+    "dari": "سوگوار",
+    "translit": "sōgwār",
+    "ru": "печальный, скорбящий"
+  },
+  {
+    "dari": "هفته",
+    "translit": "hafta",
+    "ru": "неделя"
+  },
+  {
+    "dari": "هفتوار",
+    "translit": "haftawār",
+    "ru": "еженедельный"
+  },
+  {
+    "dari": "آب",
+    "translit": "āb",
+    "ru": "вода"
+  },
+  {
+    "dari": "آبگین",
+    "translit": "ābgin",
+    "ru": "водянистый"
+  },
+  {
+    "dari": "عطر",
+    "translit": "'atr",
+    "ru": "духи, аромат"
+  },
+  {
+    "dari": "عطرآگین",
+    "translit": "'atrāgin",
+    "ru": "душистый, ароматный"
+  },
+  {
+    "dari": "ابر",
+    "translit": "abr",
+    "ru": "облако"
+  },
+  {
+    "dari": "ابرآلود",
+    "translit": "abrālud",
+    "ru": "облачный, пасмурный"
+  },
+  {
+    "dari": "استعداد",
+    "translit": "este'dād",
+    "ru": "способность"
+  },
+  {
+    "dari": "بااستعداد",
+    "translit": "bāeste'dād",
+    "ru": "способный, одарённый"
+  },
+  {
+    "dari": "ترقی",
+    "translit": "taraqqi",
+    "ru": "прогресс"
+  },
+  {
+    "dari": "مترقی",
+    "translit": "motaraqqi",
+    "ru": "прогрессивный"
+  },
+  {
+    "dari": "شدت",
+    "translit": "šeddat",
+    "ru": "сила, интенсивность"
+  },
+  {
+    "dari": "شدید",
+    "translit": "šadid",
+    "ru": "сильный, интенсивный"
+  },
+  {
+    "dari": "دموکراسی",
+    "translit": "demōkrāsi",
+    "ru": "демократия"
+  },
+  {
+    "dari": "دموکراتیک",
+    "translit": "demōkrātik",
+    "ru": "демократический"
+  },
+  {
+    "dari": "ارزشمند",
+    "translit": "arzešmand",
+    "ru": "ценный"
+  },
+  {
+    "dari": "باارزش",
+    "translit": "bāarzeš",
+    "ru": "ценный (синоним к ارزشمند)"
+  },
+  {
+    "dari": "قانونی",
+    "translit": "qānuni",
+    "ru": "законный"
+  },
+  {
+    "dari": "قانونمند",
+    "translit": "qānunmand",
+    "ru": "закономерный"
+  },
+  {
+    "dari": "آبی",
+    "translit": "ābi",
+    "ru": "водный; голубой"
+  },
+  {
+    "dari": "آبگین",
+    "translit": "ābgin",
+    "ru": "водянистый"
+  },
+  {
+    "dari": "دردناک",
+    "translit": "dardnāk",
+    "ru": "болезненный"
+  },
+  {
+    "dari": "بادرد",
+    "translit": "bādard",
+    "ru": "заботливый, добросовестный"
+  },
+  {
+    "dari": "سیب ترش",
+    "translit": "sēb-e torš",
+    "ru": "кислое яблоко"
+  },
+  {
+    "dari": "پیشانی ترش",
+    "translit": "pēšāni-ye torš",
+    "ru": "нахмуренный лоб"
+  },
+  {
+    "dari": "مؤسسه علمی",
+    "translit": "mo'assasa-ye 'elmi",
+    "ru": "научное учреждение"
+  },
+  {
+    "dari": "استفاده علمی",
+    "translit": "estefāda-ye 'elmi",
+    "ru": "научно обоснованное использование"
+  },
+  {
+    "dari": "مناسبات برادرانه",
+    "translit": "monāsebāt-e berādarāna",
+    "ru": "братские отношения"
+  },
+  {
+    "dari": "احزاب برادر",
+    "translit": "ahzāb-e berādar",
+    "ru": "братские партии"
+  },
+  {
+    "dari": "سیاست عاقلانه",
+    "translit": "seyāsat-e 'āqelāna",
+    "ru": "разумная политика"
+  },
+  {
+    "dari": "مرد عاقل",
+    "translit": "mard-e 'āqel",
+    "ru": "разумный человек"
+  },
+  {
+    "dari": "پرزهجات موتر",
+    "translit": "porzajāt-e mōtar",
+    "ru": "автомобильные детали"
+  },
+  {
+    "dari": "جاده موتررو",
+    "translit": "jādda-ye mōtarraw",
+    "ru": "автомобильная дорога"
+  },
+  {
+    "dari": "فابریکه موترسازی",
+    "translit": "fābrika-ye mōtarsāzi",
+    "ru": "автомобильный завод"
+  },
+  {
+    "dari": "سنگ آهن",
+    "translit": "sang-e āhan",
+    "ru": "железная руда"
+  },
+  {
+    "dari": "جالی آهنی",
+    "translit": "jāli-ye āhani",
+    "ru": "железная сетка"
+  },
+  {
+    "dari": "اراده آهنین",
+    "translit": "erāda-ye āhanin",
+    "ru": "железная воля"
+  },
+  {
+    "dari": "دروازه آهنپوش",
+    "translit": "darwāza-ye āhanpōš",
+    "ru": "дверь, обитая железом"
+  },
+  {
+    "dari": "انرژی برق",
+    "translit": "enerži-ye barq",
+    "ru": "электрическая энергия"
+  },
+  {
+    "dari": "اتو برقی",
+    "translit": "otu-ye barqi",
+    "ru": "электрический утюг"
+  },
+  {
+    "dari": "فاکولته طب",
+    "translit": "fākulta-ye tebb",
+    "ru": "медицинский институт"
+  },
+  {
+    "dari": "خدمات طبی",
+    "translit": "xedamāt-e tebbi",
+    "ru": "медицинское обслуживание"
+  },
+  {
+    "dari": "ساحل بحر",
+    "translit": "sāhel-e bahr",
+    "ru": "морской берег"
+  },
+  {
+    "dari": "اقلیم بحری",
+    "translit": "eqlīm-e bahri",
+    "ru": "морской климат"
+  },
+  {
+    "dari": "نور آفتاب",
+    "translit": "nūr-e āftāb",
+    "ru": "солнечный свет"
+  },
+  {
+    "dari": "سرزمین آفتابی",
+    "translit": "sarzamin-e āftābi",
+    "ru": "солнечный край"
+  },
+  {
+    "dari": "زغال سنگ",
+    "translit": "zoğāl-e sang",
+    "ru": "каменный уголь"
+  },
+  {
+    "dari": "دیوار سنگی",
+    "translit": "dēwār-e sangi",
+    "ru": "каменная стена"
+  },
+  {
+    "dari": "حزب کمونیست",
+    "translit": "hezb-e kamunēst",
+    "ru": "коммунистическая партия"
+  },
+  {
+    "dari": "جنبش کمونیستی",
+    "translit": "jonbeš-e kamunēsti",
+    "ru": "коммунистическое движение"
+  },
+  {
+    "dari": "حرفهای دروغین",
+    "translit": "harfhā-ye dorōğin",
+    "ru": "лживые слова"
+  },
+  {
+    "dari": "مرد دروغگو",
+    "translit": "mard-e dorōğgō",
+    "ru": "лживый человек"
+  },
+  {
+    "dari": "دختر غمگین",
+    "translit": "doxtar-e ğamgin",
+    "ru": "печальная девушка"
+  },
+  {
+    "dari": "خبر غمانگیز",
+    "translit": "xabar-e ğamangēz",
+    "ru": "печальное известие"
+  },
+  {
+    "dari": "نمونه تجربوی",
+    "translit": "namuna-ye tajrobawi",
+    "ru": "опытный образец"
+  },
+  {
+    "dari": "انجنیر باتجربه",
+    "translit": "enjenyar-e bātajroba",
+    "ru": "опытный инженер"
+  },
+  {
+    "dari": "منابع طبیعی",
+    "translit": "manābe'-e tabi'i",
+    "ru": "природные ресурсы"
+  },
+  {
+    "dari": "استعدادهای فطری",
+    "translit": "este'dād-hā-ye fetri",
+    "ru": "природные способности"
+  },
+  {
+    "dari": "اشخاص دولتمند",
+    "translit": "ašxās-e dawlatmand",
+    "ru": "богатые люди"
+  },
+  {
+    "dari": "ذخایر فراوان",
+    "translit": "zaxāyer-e farāwān",
+    "ru": "богатые запасы"
+  },
+  {
+    "dari": "زمین نمناک",
+    "translit": "zamin-e namnāk",
+    "ru": "сырая земля"
+  },
+  {
+    "dari": "مواد خام",
+    "translit": "mawād-e xām",
+    "ru": "сырые материалы, сырьё"
   }
 ] };
   textbook2TaskCollections.push(textbook2TaskCollection4);
