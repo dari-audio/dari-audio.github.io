@@ -2575,6 +2575,346 @@
     "translit": "dar hāl-e hāzer",
     "ru": "в настоящее время"
   }
+  {
+    "dari": "شفاخانه",
+    "translit": "šafāxāna",
+    "ru": "больница"
+  },
+  {
+    "dari": "شفا",
+    "translit": "šafā",
+    "ru": "исцеление"
+  },
+  {
+    "dari": "خانه",
+    "translit": "xāna",
+    "ru": "дом"
+  },
+  {
+    "dari": "گرمسیر",
+    "translit": "garmsēr",
+    "ru": "жаркий (о территории)"
+  },
+  {
+    "dari": "گرم",
+    "translit": "garm",
+    "ru": "горячий, тёплый"
+  },
+  {
+    "dari": "سیر",
+    "translit": "sēr",
+    "ru": "сытый"
+  },
+  {
+    "dari": "وطنپرست",
+    "translit": "watanparast",
+    "ru": "патриот"
+  },
+  {
+    "dari": "وطن",
+    "translit": "watan",
+    "ru": "родина"
+  },
+  {
+    "dari": "پرست",
+    "translit": "parast",
+    "ru": "основа настоящего времени глагола «поклоняться»"
+  },
+  {
+    "dari": "چارمغز",
+    "translit": "čārmağz",
+    "ru": "грецкий орех"
+  },
+  {
+    "dari": "چار",
+    "translit": "čār",
+    "ru": "четыре"
+  },
+  {
+    "dari": "مغز",
+    "translit": "mağz",
+    "ru": "сердцевина, мозг"
+  },
+  {
+    "dari": "مرغابی",
+    "translit": "morğābi",
+    "ru": "утка"
+  },
+  {
+    "dari": "برگریزان",
+    "translit": "bargrēzān",
+    "ru": "листопад"
+  },
+  {
+    "dari": "تیزرفتار",
+    "translit": "tēzraftār",
+    "ru": "быстроходный; легковой (об автомобиле)"
+  },
+  {
+    "dari": "ناخودآگاه",
+    "translit": "nāxodāgāh",
+    "ru": "непроизвольно"
+  },
+  {
+    "dari": "عامالمنفعه",
+    "translit": "'āmmolmanfa'a",
+    "ru": "коммунальный, общественно полезный"
+  },
+  {
+    "dari": "سراپا",
+    "translit": "sarāpā",
+    "ru": "с головы до ног; целиком"
+  },
+  {
+    "dari": "جستجو",
+    "translit": "jostojō",
+    "ru": "поиски"
+  },
+  {
+    "dari": "حقبهجانب",
+    "translit": "haqq-ba-jāneb",
+    "ru": "правый (тот, кто прав)"
+  },
+  {
+    "dari": "سرتاسر",
+    "translit": "sartāsar",
+    "ru": "с начала до конца, от края до края"
+  },
+  {
+    "dari": "راه",
+    "translit": "rāh",
+    "ru": "путь"
+  },
+  {
+    "dari": "رهگذر",
+    "translit": "rahgozar",
+    "ru": "путник, прохожий"
+  },
+  {
+    "dari": "فیل",
+    "translit": "fil",
+    "ru": "слон"
+  },
+  {
+    "dari": "فلمرغ",
+    "translit": "felmorğ",
+    "ru": "индюк"
+  },
+  {
+    "dari": "شیرخوار",
+    "translit": "šīrxār",
+    "ru": "грудной (о ребёнке)"
+  },
+  {
+    "dari": "یخچال",
+    "translit": "yaxčāl",
+    "ru": "холодильник"
+  },
+  {
+    "dari": "بهبود",
+    "translit": "behbud",
+    "ru": "улучшение"
+  },
+  {
+    "dari": "ریشسفید",
+    "translit": "rīšsafēd",
+    "ru": "пожилой; старейшина"
+  },
+  {
+    "dari": "سفارتکبرا",
+    "translit": "sefāratkobrā",
+    "ru": "посольство"
+  },
+  {
+    "dari": "پنجشنبه",
+    "translit": "panjšanbe",
+    "ru": "четверг"
+  },
+  {
+    "dari": "کتابفروشی",
+    "translit": "ketābforōšī",
+    "ru": "книжная лавка"
+  },
+  {
+    "dari": "بالاپوش",
+    "translit": "bālāpōš",
+    "ru": "пальто, плащ"
+  },
+  {
+    "dari": "ترقیخواه",
+    "translit": "taraqqix(w)āh",
+    "ru": "прогрессивный"
+  },
+  {
+    "dari": "بزرگداشت",
+    "translit": "bozorgdāšt",
+    "ru": "празднование, чествование"
+  },
+  {
+    "dari": "قالینباف",
+    "translit": "qālīnbāf",
+    "ru": "ковродел"
+  },
+  {
+    "dari": "بتدوز",
+    "translit": "butdōz",
+    "ru": "сапожник"
+  },
+  {
+    "dari": "خودساخت",
+    "translit": "xodsāxt",
+    "ru": "самозванный, фальшивый"
+  },
+  {
+    "dari": "صلحآمیز",
+    "translit": "solhāmēz",
+    "ru": "мирный"
+  },
+  {
+    "dari": "گوشتآلود",
+    "translit": "gōštālud",
+    "ru": "мясистый, толстый"
+  },
+  {
+    "dari": "آوازخوان",
+    "translit": "āwāzxān",
+    "ru": "певец"
+  },
+  {
+    "dari": "آشپز",
+    "translit": "āšpaz",
+    "ru": "повар"
+  },
+  {
+    "dari": "دوربین",
+    "translit": "durbin",
+    "ru": "бинокль"
+  },
+  {
+    "dari": "دلچسپ",
+    "translit": "delčasp",
+    "ru": "интересный"
+  },
+  {
+    "dari": "کامیاب",
+    "translit": "kāmyāb",
+    "ru": "преуспевший"
+  },
+  {
+    "dari": "دروغگو",
+    "translit": "dorōğgō",
+    "ru": "лжец; лживый"
+  },
+  {
+    "dari": "زحمتکش",
+    "translit": "zahmatkaš",
+    "ru": "трудящийся; трудолюбивый"
+  },
+  {
+    "dari": "آزادیخواهی",
+    "translit": "āzādix(w)āhī",
+    "ru": "свободолюбие"
+  },
+  {
+    "dari": "پلانگذاری",
+    "translit": "pelāngozārī",
+    "ru": "планирование"
+  },
+  {
+    "dari": "بهرهبرداری",
+    "translit": "bahrabardārī",
+    "ru": "эксплуатация"
+  },
+  {
+    "dari": "خانهسازی",
+    "translit": "xānasāzī",
+    "ru": "домостроительный; домостроение"
+  },
+  {
+    "dari": "کالاشویی",
+    "translit": "kālāšōyī",
+    "ru": "стиральный; стирка"
+  },
+  {
+    "dari": "اولاد",
+    "translit": "awlād",
+    "ru": "дети"
+  },
+  {
+    "dari": "اولاددار",
+    "translit": "awlāddār",
+    "ru": "имеющий детей"
+  },
+  {
+    "dari": "باغ",
+    "translit": "bāğ",
+    "ru": "сад"
+  },
+  {
+    "dari": "باغدار",
+    "translit": "bāğdār",
+    "ru": "садовод"
+  },
+  {
+    "dari": "زمین",
+    "translit": "zamīn",
+    "ru": "земля"
+  },
+  {
+    "dari": "زمینداری",
+    "translit": "zamīndārī",
+    "ru": "землевладение"
+  },
+  {
+    "dari": "طرف",
+    "translit": "taraf",
+    "ru": "сторона"
+  },
+  {
+    "dari": "طرفداری",
+    "translit": "tarafdārī",
+    "ru": "поддержка"
+  },
+  {
+    "dari": "ساعت",
+    "translit": "sā'at",
+    "ru": "часы"
+  },
+  {
+    "dari": "ساعتساز",
+    "translit": "sā'atsāz",
+    "ru": "часовщик"
+  },
+  {
+    "dari": "موتر",
+    "translit": "mōtar",
+    "ru": "автомобиль"
+  },
+  {
+    "dari": "موترسازی",
+    "translit": "mōtarsāzī",
+    "ru": "автомобилестроение; автомобилестроительный"
+  },
+  {
+    "dari": "زبان",
+    "translit": "zabān",
+    "ru": "язык"
+  },
+  {
+    "dari": "زبانشناس",
+    "translit": "zabānšenās",
+    "ru": "языковед"
+  },
+  {
+    "dari": "شرق",
+    "translit": "šarq",
+    "ru": "восток"
+  },
+  {
+    "dari": "شرقشناسی",
+    "translit": "šarqšenāsī",
+    "ru": "востоковедение"
+  },
 ] }];
 
   const textbook2TaskCollection8 = { id: 1008, lessonId: 8, title: "Урок 8 · Слова из заданий", cards: [
@@ -7562,78 +7902,6 @@
   }
 ] };
   textbook2TaskCollections.push(textbook2TaskCollection6);
-
-  const textbook2TaskCollection7 = { id: 1007, lessonId: 7, title: "Урок 7 · Слова из заданий", cards: [
-    {"dari":"شفاخانه","translit":"šafāxāna","ru":"больница"},
-    {"dari":"شفا","translit":"šafā","ru":"исцеление"},
-    {"dari":"خانه","translit":"xāna","ru":"дом"},
-    {"dari":"گرمسیر","translit":"garmsēr","ru":"жаркий (о территории)"},
-    {"dari":"گرم","translit":"garm","ru":"горячий, тёплый"},
-    {"dari":"سیر","translit":"sēr","ru":"сытый"},
-    {"dari":"وطنپرست","translit":"watanparast","ru":"патриот"},
-    {"dari":"وطن","translit":"watan","ru":"родина"},
-    {"dari":"پرست","translit":"parast","ru":"основа настоящего времени глагола «поклоняться»"},
-    {"dari":"چارمغز","translit":"čārmağz","ru":"грецкий орех"},
-    {"dari":"چار","translit":"čār","ru":"четыре"},
-    {"dari":"مغز","translit":"mağz","ru":"сердцевина, мозг"},
-    {"dari":"مرغابی","translit":"morğābi","ru":"утка"},
-    {"dari":"برگریزان","translit":"bargrēzān","ru":"листопад"},
-    {"dari":"تیزرفتار","translit":"tēzraftār","ru":"быстроходный; легковой (об автомобиле)"},
-    {"dari":"ناخودآگاه","translit":"nāxodāgāh","ru":"непроизвольно"},
-    {"dari":"عامالمنفعه","translit":"'āmmolmanfa'a","ru":"коммунальный, общественно полезный"},
-    {"dari":"سراپا","translit":"sarāpā","ru":"с головы до ног; целиком"},
-    {"dari":"جستجو","translit":"jostojō","ru":"поиски"},
-    {"dari":"حقبهجانب","translit":"haqq-ba-jāneb","ru":"правый (тот, кто прав)"},
-    {"dari":"سرتاسر","translit":"sartāsar","ru":"с начала до конца, от края до края"},
-    {"dari":"راه","translit":"rāh","ru":"путь"},
-    {"dari":"رهگذر","translit":"rahgozar","ru":"путник, прохожий"},
-    {"dari":"فیل","translit":"fil","ru":"слон"},
-    {"dari":"فلمرغ","translit":"felmorğ","ru":"индюк"},
-    {"dari":"شیرخوار","translit":"šīrxār","ru":"грудной (о ребёнке)"},
-    {"dari":"یخچال","translit":"yaxčāl","ru":"холодильник"},
-    {"dari":"بهبود","translit":"behbud","ru":"улучшение"},
-    {"dari":"ریشسفید","translit":"rīšsafēd","ru":"пожилой; старейшина"},
-    {"dari":"سفارتکبرا","translit":"sefāratkobrā","ru":"посольство"},
-    {"dari":"پنجشنبه","translit":"panjšanbe","ru":"четверг"},
-    {"dari":"کتابفروشی","translit":"ketābforōšī","ru":"книжная лавка"},
-    {"dari":"بالاپوش","translit":"bālāpōš","ru":"пальто, плащ"},
-    {"dari":"ترقیخواه","translit":"taraqqix(w)āh","ru":"прогрессивный"},
-    {"dari":"بزرگداشت","translit":"bozorgdāšt","ru":"празднование, чествование"},
-    {"dari":"قالینباف","translit":"qālīnbāf","ru":"ковродел"},
-    {"dari":"بتدوز","translit":"butdōz","ru":"сапожник"},
-    {"dari":"خودساخت","translit":"xodsāxt","ru":"самозванный, фальшивый"},
-    {"dari":"صلحآمیز","translit":"solhāmēz","ru":"мирный"},
-    {"dari":"گوشتآلود","translit":"gōštālud","ru":"мясистый, толстый"},
-    {"dari":"آوازخوان","translit":"āwāzxān","ru":"певец"},
-    {"dari":"آشپز","translit":"āšpaz","ru":"повар"},
-    {"dari":"دوربین","translit":"durbin","ru":"бинокль"},
-    {"dari":"دلچسپ","translit":"delčasp","ru":"интересный"},
-    {"dari":"کامیاب","translit":"kāmyāb","ru":"преуспевший"},
-    {"dari":"دروغگو","translit":"dorōğgō","ru":"лжец; лживый"},
-    {"dari":"زحمتکش","translit":"zahmatkaš","ru":"трудящийся; трудолюбивый"},
-    {"dari":"آزادیخواهی","translit":"āzādix(w)āhī","ru":"свободолюбие"},
-    {"dari":"پلانگذاری","translit":"pelāngozārī","ru":"планирование"},
-    {"dari":"بهرهبرداری","translit":"bahrabardārī","ru":"эксплуатация"},
-    {"dari":"خانهسازی","translit":"xānasāzī","ru":"домостроительный; домостроение"},
-    {"dari":"کالاشویی","translit":"kālāšōyī","ru":"стиральный; стирка"},
-    {"dari":"اولاد","translit":"awlād","ru":"дети"},
-    {"dari":"اولاددار","translit":"awlāddār","ru":"имеющий детей"},
-    {"dari":"باغ","translit":"bāğ","ru":"сад"},
-    {"dari":"باغدار","translit":"bāğdār","ru":"садовод"},
-    {"dari":"زمین","translit":"zamīn","ru":"земля"},
-    {"dari":"زمینداری","translit":"zamīndārī","ru":"землевладение"},
-    {"dari":"طرف","translit":"taraf","ru":"сторона"},
-    {"dari":"طرفداری","translit":"tarafdārī","ru":"поддержка"},
-    {"dari":"ساعت","translit":"sā'at","ru":"часы"},
-    {"dari":"ساعتساز","translit":"sā'atsāz","ru":"часовщик"},
-    {"dari":"موتر","translit":"mōtar","ru":"автомобиль"},
-    {"dari":"موترسازی","translit":"mōtarsāzī","ru":"автомобилестроение; автомобилестроительный"},
-    {"dari":"زبان","translit":"zabān","ru":"язык"},
-    {"dari":"زبانشناس","translit":"zabānšenās","ru":"языковед"},
-    {"dari":"شرق","translit":"šarq","ru":"восток"},
-    {"dari":"شرقشناسی","translit":"šarqšenāsī","ru":"востоковедение"}
-  ] };
-  textbook2TaskCollections.push(textbook2TaskCollection7);
 
   const textbook2Collections = Array.from({ length: 23 }, (_, index) => ({
     id: index + 1, title: `Урок ${index + 1}`, description: textbook2LessonDescriptions[index + 1] || "",
