@@ -2574,7 +2574,7 @@
     "dari": "در حال حاضر",
     "translit": "dar hāl-e hāzer",
     "ru": "в настоящее время"
-  }
+  },
   {
     "dari": "شفاخانه",
     "translit": "šafāxāna",
