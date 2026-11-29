@@ -4302,7 +4302,533 @@
     "dari": "خاک به سرم!",
     "translit": "xāk ba sar-am!",
     "ru": "Горе мне!"
+  },
+  {
+    "dari": "کلید",
+    "translit": "kelid",
+    "ru": "ключ"
+  },
+  {
+    "dari": "راپور",
+    "translit": "rāpōr",
+    "ru": "сообщение, рапорт"
+  },
+  {
+    "dari": "کودتا",
+    "translit": "kudatā",
+    "ru": "государственный переворот"
+  },
+  {
+    "dari": "لیلام",
+    "translit": "lilām",
+    "ru": "лавка подержанных товаров"
+  },
+  {
+    "dari": "بکس",
+    "translit": "baks",
+    "ru": "чемодан, портфель"
+  },
+  {
+    "dari": "ایستیشن",
+    "translit": "estēšan",
+    "ru": "станция"
+  },
+  {
+    "dari": "بیلر",
+    "translit": "bēlar",
+    "ru": "бочка"
+  },
+  {
+    "dari": "آفتابکروج",
+    "translit": "āftābkoruj",
+    "ru": "автопогрузчик"
+  },
+  {
+    "dari": "اقلیم",
+    "translit": "eqlim",
+    "ru": "климат"
+  },
+  {
+    "dari": "مقناطیس",
+    "translit": "meqnātīs",
+    "ru": "магнит"
+  },
+  {
+    "dari": "پتلون",
+    "translit": "patlun",
+    "ru": "брюки"
+  },
+  {
+    "dari": "سوسیالیزم",
+    "translit": "sōsyālīzm",
+    "ru": "социализм"
+  },
+  {
+    "dari": "رژیم",
+    "translit": "režīm",
+    "ru": "режим, строй"
+  },
+  {
+    "dari": "کوپراتیف",
+    "translit": "kōparātīf",
+    "ru": "кооператив"
+  },
+  {
+    "dari": "بم",
+    "translit": "bam",
+    "ru": "граната, бомба"
+  },
+  {
+    "dari": "فوتبول",
+    "translit": "fōtbol",
+    "ru": "футбол"
+  },
+  {
+    "dari": "کیلوگرام",
+    "translit": "kilogrām",
+    "ru": "килограмм"
+  },
+  {
+    "dari": "ملیون",
+    "translit": "melyun",
+    "ru": "миллион"
+  },
+  {
+    "dari": "میبل",
+    "translit": "mēbel",
+    "ru": "мебель"
+  },
+  {
+    "dari": "آپارتمان",
+    "translit": "apārtomān",
+    "ru": "квартира"
+  },
+  {
+    "dari": "تلیفون",
+    "translit": "tēlefun",
+    "ru": "телефон"
+  },
+  {
+    "dari": "توربین",
+    "translit": "turbīn",
+    "ru": "турбина"
+  },
+  {
+    "dari": "پمپ",
+    "translit": "pamp",
+    "ru": "насос"
+  },
+  {
+    "dari": "لاری",
+    "translit": "lārī",
+    "ru": "грузовой автомобиль"
+  },
+  {
+    "dari": "ریل",
+    "translit": "rēl",
+    "ru": "поезд"
+  },
+  {
+    "dari": "کلچ",
+    "translit": "kalač",
+    "ru": "сцепление"
+  },
+  {
+    "dari": "پالیسی",
+    "translit": "pālīsī",
+    "ru": "политика, политический курс"
+  },
+  {
+    "dari": "سیاست",
+    "translit": "seyāsat",
+    "ru": "политика"
+  },
+  {
+    "dari": "فامیل",
+    "translit": "fāmīl",
+    "ru": "семья"
+  },
+  {
+    "dari": "خانواده",
+    "translit": "xānwāda",
+    "ru": "семья"
+  },
+  {
+    "dari": "قیر",
+    "translit": "qīr",
+    "ru": "асфальт, битум"
+  },
+  {
+    "dari": "لست",
+    "translit": "lest",
+    "ru": "список"
+  },
+  {
+    "dari": "فهرست",
+    "translit": "fehrest",
+    "ru": "список, оглавление"
+  },
+  {
+    "dari": "وارشا",
+    "translit": "Wārsā",
+    "ru": "Варшава"
+  },
+  {
+    "dari": "آلمان",
+    "translit": "Ālmān",
+    "ru": "Германия"
+  },
+  {
+    "dari": "اوتریش",
+    "translit": "Otriš",
+    "ru": "Австрия"
+  },
+  {
+    "dari": "استریا",
+    "translit": "Asteryā",
+    "ru": "Австрия"
+  },
+  {
+    "dari": "گیلن",
+    "translit": "gēlan",
+    "ru": "канистра"
+  },
+  {
+    "dari": "پروپاگند",
+    "translit": "porōpāgand",
+    "ru": "пропаганда (злонамеренная)"
+  },
+  {
+    "dari": "تیپیک",
+    "translit": "tipik",
+    "ru": "необычный, оригинальный"
+  },
+  {
+    "dari": "سپورتی",
+    "translit": "sopōrtī",
+    "ru": "спортивный"
+  },
+  {
+    "dari": "موتروان",
+    "translit": "mōtarwān",
+    "ru": "водитель"
+  },
+  {
+    "dari": "پلانگذاری",
+    "translit": "pelāngozārī",
+    "ru": "планирование"
+  },
+  {
+    "dari": "پستخانه",
+    "translit": "postaxāna",
+    "ru": "почтамт, отделение связи"
+  },
+  {
+    "dari": "تایپ کردن",
+    "translit": "tayp kardan",
+    "ru": "печатать (на машинке)"
+  },
+  {
+    "dari": "نوت دادن",
+    "translit": "nōt dādan",
+    "ru": "подсказывать"
+  },
+  {
+    "dari": "دموکراتیک",
+    "translit": "demōkrātīk",
+    "ru": "демократический"
+  },
+  {
+    "dari": "المپیک",
+    "translit": "olampīk",
+    "ru": "олимпийский"
+  },
+  {
+    "dari": "فیودالیزم",
+    "translit": "fyudālīzm",
+    "ru": "феодализм"
+  },
+  {
+    "dari": "جیالوجیست",
+    "translit": "jeyālōjist",
+    "ru": "геолог"
+  },
+  {
+    "dari": "باندیست",
+    "translit": "bāndist",
+    "ru": "бандит"
+  },
+  {
+    "dari": "انانسر",
+    "translit": "anānsar",
+    "ru": "конферансье"
+  },
+  {
+    "dari": "خدا",
+    "translit": "xodā",
+    "ru": "бог"
+  },
+  {
+    "dari": "الله",
+    "translit": "allāh",
+    "ru": "аллах"
+  },
+  {
+    "dari": "قرآن",
+    "translit": "Qor'ān",
+    "ru": "Коран"
+  },
+  {
+    "dari": "توبه",
+    "translit": "tōba",
+    "ru": "покаяние, зарок"
+  },
+  {
+    "dari": "خیر",
+    "translit": "xayr",
+    "ru": "милость (божья); добро"
+  },
+  {
+    "dari": "خدا حافظ",
+    "translit": "Xodā hāfez",
+    "ru": "до свидания"
+  },
+  {
+    "dari": "به امان خدا",
+    "translit": "ba amān-e xodā",
+    "ru": "с богом; на попечение бога"
+  },
+  {
+    "dari": "(شما را) به خدا سپردم",
+    "translit": "(šomā rā) ba xodā sopordam",
+    "ru": "вручаю (вас) богу"
+  },
+  {
+    "dari": "خدا یارتان",
+    "translit": "xodā yār-etān",
+    "ru": "бог (да будет) ваш друг"
+  },
+  {
+    "dari": "پناهتان به خدا",
+    "translit": "panāh-etān ba xodā",
+    "ru": "ваше убежище у бога"
+  },
+  {
+    "dari": "قسم",
+    "translit": "qasam",
+    "ru": "клятва"
+  },
+  {
+    "dari": "قسم دادن",
+    "translit": "qasam dādan",
+    "ru": "заклинать; заставлять клясться"
+  },
+  {
+    "dari": "والله",
+    "translit": "wallā",
+    "ru": "ей-богу"
+  },
+  {
+    "dari": "والله و بالله",
+    "translit": "wallā-wo bellā",
+    "ru": "ей-богу"
+  },
+  {
+    "dari": "به خدا قسم است که",
+    "translit": "ba xodā qasam ast ke",
+    "ru": "клянусь богом, что..."
+  },
+  {
+    "dari": "خدا شاهد است که",
+    "translit": "xodā šāhed ast ke",
+    "ru": "бог свидетель, что..."
+  },
+  {
+    "dari": "خدا و راستی",
+    "translit": "xodā-wo rāstī",
+    "ru": "ей-богу; бог и правда"
+  },
+  {
+    "dari": "به قرآن",
+    "translit": "ba Qor'ān",
+    "ru": "клянусь Кораном"
+  },
+  {
+    "dari": "ترا به خدا",
+    "translit": "torā ba xodā",
+    "ru": "заклинаю тебя богом"
+  },
+  {
+    "dari": "ترا والله",
+    "translit": "torā wallā",
+    "ru": "заклинаю тебя"
+  },
+  {
+    "dari": "خدا کند",
+    "translit": "xodā konad",
+    "ru": "дай бог"
+  },
+  {
+    "dari": "خدا نکند",
+    "translit": "xodā nakonad",
+    "ru": "не дай бог"
+  },
+  {
+    "dari": "انشاءالله",
+    "translit": "enšā'allāh",
+    "ru": "бог даст; надеюсь"
+  },
+  {
+    "dari": "خدا ناخواسته",
+    "translit": "xodā(y) nāxāsta",
+    "ru": "не дай бог"
+  },
+  {
+    "dari": "خدا ناخواسته باشد",
+    "translit": "xodā nāxāsta bāšad",
+    "ru": "как жаль"
+  },
+  {
+    "dari": "دعا",
+    "translit": "do'ā",
+    "ru": "молитва"
+  },
+  {
+    "dari": "بد دعا",
+    "translit": "baddo'ā",
+    "ru": "проклятие"
+  },
+  {
+    "dari": "بدوا",
+    "translit": "badwā",
+    "ru": "проклятие"
+  },
+  {
+    "dari": "الهی",
+    "translit": "elāhi",
+    "ru": "дай бог..."
+  },
+  {
+    "dari": "از خدا خواستم",
+    "translit": "az xodā xāstam",
+    "ru": "я попросил бога"
+  },
+  {
+    "dari": "خدا خیر کند",
+    "translit": "xodā xayr konad",
+    "ru": "дай бог"
+  },
+  {
+    "dari": "خدا خیر پیش کند",
+    "translit": "xodā xayr pēš konad",
+    "ru": "дай бог"
+  },
+  {
+    "dari": "خدا مبارک کند",
+    "translit": "xodā mobārak konad",
+    "ru": "благослови бог"
+  },
+  {
+    "dari": "خدا ترا عمر بدهد",
+    "translit": "xodā to-rā 'omr bedehad",
+    "ru": "да продлит бог твою жизнь"
+  },
+  {
+    "dari": "خدا ترا از ما نگیرد",
+    "translit": "xodā to-rā az mā nagirad",
+    "ru": "храни тебя бог"
+  },
+  {
+    "dari": "خدا ترا انصاف بدهد",
+    "translit": "xodā to-rā ensāf bedehad",
+    "ru": "бог тебе судья"
+  },
+  {
+    "dari": "در قهر خدا شوی",
+    "translit": "dar qahr-e xodā šawī",
+    "ru": "да разгневается на тебя бог"
+  },
+  {
+    "dari": "خدا ترا جزا بدهد",
+    "translit": "xodā to-rā jazā bedehad",
+    "ru": "накажи тебя бог"
+  },
+  {
+    "dari": "شکر",
+    "translit": "šokr",
+    "ru": "слава богу; спасибо"
+  },
+  {
+    "dari": "خدا را شکر",
+    "translit": "xodā rā šokr",
+    "ru": "слава богу"
+  },
+  {
+    "dari": "الحمد لله",
+    "translit": "alhamdolellāh",
+    "ru": "слава богу"
+  },
+  {
+    "dari": "فضل خدا",
+    "translit": "fazl-e xodā",
+    "ru": "божья милость"
+  },
+  {
+    "dari": "خدا مهربان است",
+    "translit": "xodā mehrebān ast",
+    "ru": "бог милостив"
+  },
+  {
+    "dari": "توکل به خدا",
+    "translit": "tawakkol ba xodā",
+    "ru": "уповаю на бога"
+  },
+  {
+    "dari": "ماشاءالله",
+    "translit": "māšā'allāh",
+    "ru": "чтоб не сглазить"
+  },
+  {
+    "dari": "نام خدا",
+    "translit": "nām-e xodā",
+    "ru": "чтоб не сглазить; имя бога"
+  },
+  {
+    "dari": "خیرالله",
+    "translit": "xayrollāh",
+    "ru": "благо от бога"
+  },
+  {
+    "dari": "بخیر",
+    "translit": "baxayr",
+    "ru": "с богом"
+  },
+  {
+    "dari": "بسم الله",
+    "translit": "besmellāh",
+    "ru": "начнём!; во имя бога"
+  },
+  {
+    "dari": "استغفرالله",
+    "translit": "astağfarollāh",
+    "ru": "что вы!; помилуй боже"
+  },
+  {
+    "dari": "یرحمک الله",
+    "translit": "yarhamakollāh",
+    "ru": "будь здоров!"
+  },
+  {
+    "dari": "لا حول ولا",
+    "translit": "lāhawlawalā",
+    "ru": "о боже!"
+  },
+  {
+    "dari": "خیر است",
+    "translit": "xayr ast",
+    "ru": "ладно, пусть будет так"
   }
+
 ] };
   textbook2TaskCollections.push(textbook2TaskCollection8);
 
