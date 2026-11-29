@@ -7119,6 +7119,446 @@
     "dari": "به ظرفیت بیست هزار کیلووات",
     "translit": "ba zarfiyat-e bīst hazār kīlōwāt",
     "ru": "мощностью 20 тыс. кВт"
+  },
+  {
+    "dari": "زر",
+    "translit": "zar",
+    "ru": "золото"
+  },
+  {
+    "dari": "زرگر",
+    "translit": "zargar",
+    "ru": "ювелир"
+  },
+  {
+    "dari": "آهن",
+    "translit": "āhan",
+    "ru": "железо"
+  },
+  {
+    "dari": "آهنگر",
+    "translit": "āhangar",
+    "ru": "кузнец"
+  },
+  {
+    "dari": "گل",
+    "translit": "gel",
+    "ru": "глина"
+  },
+  {
+    "dari": "گلکار",
+    "translit": "gelkār",
+    "ru": "каменщик"
+  },
+  {
+    "dari": "خدمت",
+    "translit": "xedmat",
+    "ru": "служба"
+  },
+  {
+    "dari": "خدمتگار",
+    "translit": "xedmatgār",
+    "ru": "слуга"
+  },
+  {
+    "dari": "توپ",
+    "translit": "tōp",
+    "ru": "пушка"
+  },
+  {
+    "dari": "توپچی",
+    "translit": "tōpči",
+    "ru": "артиллерист"
+  },
+  {
+    "dari": "سماور",
+    "translit": "samāwār",
+    "ru": "чайная; самовар"
+  },
+  {
+    "dari": "سماورچی",
+    "translit": "samāwārči",
+    "ru": "хозяин чайной"
+  },
+  {
+    "dari": "دروازه",
+    "translit": "darwāza",
+    "ru": "дверь, ворота"
+  },
+  {
+    "dari": "دروازهبان",
+    "translit": "darwāzabān",
+    "ru": "привратник"
+  },
+  {
+    "dari": "میز",
+    "translit": "mēz",
+    "ru": "стол"
+  },
+  {
+    "dari": "میزبان",
+    "translit": "mēzbān",
+    "ru": "хозяин дома; тот, кто угощает"
+  },
+  {
+    "dari": "شتر",
+    "translit": "šotor",
+    "ru": "верблюд"
+  },
+  {
+    "dari": "شتروان",
+    "translit": "šotorwān",
+    "ru": "погонщик верблюдов"
+  },
+  {
+    "dari": "گادی",
+    "translit": "gādi",
+    "ru": "повозка"
+  },
+  {
+    "dari": "گادیوان",
+    "translit": "gādiwān",
+    "ru": "возница"
+  },
+  {
+    "dari": "شیر",
+    "translit": "šīr",
+    "ru": "молоко"
+  },
+  {
+    "dari": "شیروالا",
+    "translit": "šīrwālā",
+    "ru": "молочник"
+  },
+  {
+    "dari": "بایسکل",
+    "translit": "bāysekel",
+    "ru": "велосипед"
+  },
+  {
+    "dari": "بایسکلوالا",
+    "translit": "bāysekelwālā",
+    "ru": "велосипедист"
+  },
+  {
+    "dari": "نان",
+    "translit": "nān",
+    "ru": "хлеб"
+  },
+  {
+    "dari": "نانوا",
+    "translit": "nānwā",
+    "ru": "пекарь, булочник"
+  },
+  {
+    "dari": "پیشه",
+    "translit": "pēša",
+    "ru": "профессия, ремесло"
+  },
+  {
+    "dari": "پیشه‌ور",
+    "translit": "pešawar",
+    "ru": "ремесленник"
+  },
+  {
+    "dari": "مزد",
+    "translit": "mozd",
+    "ru": "плата за труд"
+  },
+  {
+    "dari": "مزدور",
+    "translit": "mozdur",
+    "ru": "батрак, поденщик"
+  },
+  {
+    "dari": "کسبه",
+    "translit": "kasaba",
+    "ru": "ремесленник"
+  },
+  {
+    "dari": "کسبه‌کار",
+    "translit": "kasabakār",
+    "ru": "ремесленник"
+  },
+  {
+    "dari": "گدا",
+    "translit": "godā(y)",
+    "ru": "нищий"
+  },
+  {
+    "dari": "گداگر",
+    "translit": "godāygar",
+    "ru": "нищий"
+  },
+  {
+    "dari": "یاد",
+    "translit": "yād",
+    "ru": "память"
+  },
+  {
+    "dari": "یادگار",
+    "translit": "yādgār",
+    "ru": "реликвия, сувенир"
+  },
+  {
+    "dari": "سایه",
+    "translit": "sāya",
+    "ru": "тень"
+  },
+  {
+    "dari": "سایه‌بان",
+    "translit": "sāyabān",
+    "ru": "навес (от солнца)"
+  },
+  {
+    "dari": "عکاس",
+    "translit": "'akkās",
+    "ru": "фотограф"
+  },
+  {
+    "dari": "نساج",
+    "translit": "nassāj",
+    "ru": "ткач"
+  },
+  {
+    "dari": "نجار",
+    "translit": "najjār",
+    "ru": "плотник, столяр"
+  },
+  {
+    "dari": "سفید",
+    "translit": "safēd",
+    "ru": "белый"
+  },
+  {
+    "dari": "سفیدی",
+    "translit": "safēdi",
+    "ru": "белизна"
+  },
+  {
+    "dari": "آزاد",
+    "translit": "āzād",
+    "ru": "свободный"
+  },
+  {
+    "dari": "آزادی",
+    "translit": "āzādi",
+    "ru": "свобода"
+  },
+  {
+    "dari": "تازه",
+    "translit": "tāza",
+    "ru": "свежий"
+  },
+  {
+    "dari": "تازگی",
+    "translit": "tāzagi",
+    "ru": "свежесть"
+  },
+  {
+    "dari": "تنها",
+    "translit": "tanhā",
+    "ru": "одинокий"
+  },
+  {
+    "dari": "تنهایی",
+    "translit": "tanhāyi",
+    "ru": "одиночество"
+  },
+  {
+    "dari": "نیکو",
+    "translit": "nēkō",
+    "ru": "добрый, хороший"
+  },
+  {
+    "dari": "نیکویی",
+    "translit": "nēkōyi",
+    "ru": "доброта"
+  },
+  {
+    "dari": "دوست",
+    "translit": "dōst",
+    "ru": "друг"
+  },
+  {
+    "dari": "دوستی",
+    "translit": "dōsti",
+    "ru": "дружба"
+  },
+  {
+    "dari": "همسایه",
+    "translit": "hamsāya",
+    "ru": "сосед"
+  },
+  {
+    "dari": "همسایگی",
+    "translit": "hamsāyagi",
+    "ru": "соседство"
+  },
+  {
+    "dari": "کلال",
+    "translit": "kolāl",
+    "ru": "гончар"
+  },
+  {
+    "dari": "کلالی",
+    "translit": "kolāli",
+    "ru": "гончарное производство"
+  },
+  {
+    "dari": "زرگر",
+    "translit": "zargar",
+    "ru": "ювелир"
+  },
+  {
+    "dari": "زرگری",
+    "translit": "zargari",
+    "ru": "ювелирное дело"
+  },
+  {
+    "dari": "جوالی",
+    "translit": "jowāli",
+    "ru": "грузчик"
+  },
+  {
+    "dari": "جوالیگری",
+    "translit": "jowāligari",
+    "ru": "работа грузчика"
+  },
+  {
+    "dari": "هندو",
+    "translit": "hendu",
+    "ru": "индус"
+  },
+  {
+    "dari": "هندوگری",
+    "translit": "hendugari",
+    "ru": "исповедание индуизма"
+  },
+  {
+    "dari": "گرم",
+    "translit": "garm",
+    "ru": "горячий, тёплый"
+  },
+  {
+    "dari": "گرما",
+    "translit": "garmā",
+    "ru": "жара, теплота"
+  },
+  {
+    "dari": "پهن",
+    "translit": "pahn",
+    "ru": "широкий, просторный"
+  },
+  {
+    "dari": "پهنا",
+    "translit": "pahnā",
+    "ru": "ширь, простор"
+  },
+  {
+    "dari": "فعال",
+    "translit": "fa''āl",
+    "ru": "действующий, активный"
+  },
+  {
+    "dari": "فعالیت",
+    "translit": "fa''āleyyat",
+    "ru": "деятельность, активность"
+  },
+  {
+    "dari": "ظرف",
+    "translit": "zarf",
+    "ru": "посуда"
+  },
+  {
+    "dari": "ظرفیت",
+    "translit": "zarfeyyat",
+    "ru": "вместимость, мощность"
+  },
+  {
+    "dari": "موجود",
+    "translit": "mawjud",
+    "ru": "существующий"
+  },
+  {
+    "dari": "موجودیت",
+    "translit": "mawjudeyyat",
+    "ru": "существование, наличие"
+  },
+  {
+    "dari": "مولد",
+    "translit": "mowalled",
+    "ru": "производитель"
+  },
+  {
+    "dari": "مولدیت",
+    "translit": "mowalledeyyat",
+    "ru": "производительность"
+  },
+  {
+    "dari": "مثمر",
+    "translit": "mosmer",
+    "ru": "плодотворный"
+  },
+  {
+    "dari": "مثمریت",
+    "translit": "mosmereyyat",
+    "ru": "плодотворность"
+  },
+  {
+    "dari": "مرکزی",
+    "translit": "markazi",
+    "ru": "центральный"
+  },
+  {
+    "dari": "مرکزیت",
+    "translit": "markazeyyat",
+    "ru": "централизм"
+  },
+  {
+    "dari": "اصولی",
+    "translit": "osuli",
+    "ru": "принципиальный"
+  },
+  {
+    "dari": "اصولیت",
+    "translit": "osuleyyat",
+    "ru": "принципиальность"
+  },
+  {
+    "dari": "امن",
+    "translit": "amn",
+    "ru": "безопасный (редко)"
+  },
+  {
+    "dari": "امنیت",
+    "translit": "amneyyat",
+    "ru": "безопасность"
+  },
+  {
+    "dari": "رفاه",
+    "translit": "refāh",
+    "ru": "благосостояние"
+  },
+  {
+    "dari": "رفاهیت",
+    "translit": "refāheyyat",
+    "ru": "благосостояние, благополучие"
+  },
+  {
+    "dari": "شخصیت",
+    "translit": "šaxseyyat",
+    "ru": "лицо, деятель"
+  },
+  {
+    "dari": "جمعیت",
+    "translit": "jam'eyyat",
+    "ru": "общество, сборище"
+  },
+  {
+    "dari": "ملی کردن",
+    "translit": "mellikardan",
+    "ru": "национализировать; делать национальным"
   }
 ] };
   textbook2TaskCollections.push(textbook2TaskCollection6);
