@@ -5969,6 +5969,646 @@
     "dari": "مجرد",
     "translit": "mojarrad",
     "ru": "абстрактный; холостой, одинокий"
+  },
+  {
+    "dari": "مکتب",
+    "translit": "maktab",
+    "ru": "школа (имя места)"
+  },
+  {
+    "dari": "اکثر",
+    "translit": "aksar",
+    "ru": "многие (форма превосходной степени)"
+  },
+  {
+    "dari": "تحکیم",
+    "translit": "tahkim",
+    "ru": "утверждение; закрепление (имя действия второй породы)"
+  },
+  {
+    "dari": "متعلم",
+    "translit": "mota'allem",
+    "ru": "учащийся (действительное причастие)"
+  },
+  {
+    "dari": "ضرب المثل",
+    "translit": "zarbolmasal",
+    "ru": "пословица"
+  },
+  {
+    "dari": "کامل الحقوق",
+    "translit": "kāmelolhoquq",
+    "ru": "полноправный"
+  },
+  {
+    "dari": "بالعکس",
+    "translit": "bel'aks",
+    "ru": "наоборот"
+  },
+  {
+    "dari": "دار الانشاء",
+    "translit": "dārol'enšā",
+    "ru": "секретариат"
+  },
+  {
+    "dari": "مفقود الاثر",
+    "translit": "mafqudol'asar",
+    "ru": "пропавший без вести"
+  },
+  {
+    "dari": "الان",
+    "translit": "al'ān",
+    "ru": "сейчас"
+  },
+  {
+    "dari": "الجبر",
+    "translit": "aljabr",
+    "ru": "алгебра"
+  },
+  {
+    "dari": "المغرب",
+    "translit": "Almağreb",
+    "ru": "Марокко"
+  },
+  {
+    "dari": "الحمد لله",
+    "translit": "alhamdolellāh",
+    "ru": "слава Аллаху!"
+  },
+  {
+    "dari": "عکس العمل",
+    "translit": "'aksol'amal",
+    "ru": "реакция; отражение"
+  },
+  {
+    "dari": "کثیر الاولاد",
+    "translit": "kasirolawlād",
+    "ru": "многодетный"
+  },
+  {
+    "dari": "مجمع الجزایر",
+    "translit": "majma'oljazāyer",
+    "ru": "архипелаг"
+  },
+  {
+    "dari": "رسم الخط",
+    "translit": "rasmolxatt",
+    "ru": "письменность"
+  },
+  {
+    "dari": "صعب العبور",
+    "translit": "sa'bol'obur",
+    "ru": "труднопроходимый"
+  },
+  {
+    "dari": "قریب الوقوع",
+    "translit": "qaribolwoqu'",
+    "ru": "предстоящий"
+  },
+  {
+    "dari": "سوق الجیشی",
+    "translit": "sawqoljayši",
+    "ru": "стратегический"
+  },
+  {
+    "dari": "بین المللی",
+    "translit": "baynolmelali",
+    "ru": "международный"
+  },
+  {
+    "dari": "فارغ التحصیل",
+    "translit": "faregottahsil",
+    "ru": "выпускник"
+  },
+  {
+    "dari": "فوق الذکر",
+    "translit": "fawqozzekr",
+    "ru": "вышеупомянутый"
+  },
+  {
+    "dari": "شیخ السفرا",
+    "translit": "šayxossofarā",
+    "ru": "дуайен дипломатического корпуса"
+  },
+  {
+    "dari": "دایره",
+    "translit": "dāyera",
+    "ru": "круг, сфера"
+  },
+  {
+    "dari": "دایره المعارف",
+    "translit": "dāyeratolma'āref",
+    "ru": "энциклопедия"
+  },
+  {
+    "dari": "زحمت",
+    "translit": "zahmat",
+    "ru": "труд"
+  },
+  {
+    "dari": "حق الزحمه",
+    "translit": "haqqozzahma",
+    "ru": "гонорар, плата за труд"
+  },
+  {
+    "dari": "صحت",
+    "translit": "sehhat",
+    "ru": "здоровье"
+  },
+  {
+    "dari": "حفظ الصحه",
+    "translit": "hefzossehha",
+    "ru": "здравоохранение"
+  },
+  {
+    "dari": "ملت",
+    "translit": "mellat",
+    "ru": "нация"
+  },
+  {
+    "dari": "کثیر الملل",
+    "translit": "kasirolmella",
+    "ru": "многонациональный"
+  },
+  {
+    "dari": "مدت",
+    "translit": "moddat",
+    "ru": "период"
+  },
+  {
+    "dari": "طویل المده",
+    "translit": "tawilolmoddat",
+    "ru": "долгосрочный"
+  },
+  {
+    "dari": "متساوی الحقوق",
+    "translit": "motasāwiyolhoquq",
+    "ru": "равноправный"
+  },
+  {
+    "dari": "قاضی القضات",
+    "translit": "qāziyolqozāt",
+    "ru": "верховный судья"
+  },
+  {
+    "dari": "بلخصوص",
+    "translit": "belxosus",
+    "ru": "в особенности"
+  },
+  {
+    "dari": "بالکل",
+    "translit": "belkoll",
+    "ru": "полностью"
+  },
+  {
+    "dari": "بالنتیجه",
+    "translit": "bennatija",
+    "ru": "в результате"
+  },
+  {
+    "dari": "فی الحال",
+    "translit": "felhāl",
+    "ru": "в настоящее время"
+  },
+  {
+    "dari": "علی البدل",
+    "translit": "alalbadal",
+    "ru": "сменяемый, непостоянный"
+  },
+  {
+    "dari": "حتی الامکان",
+    "translit": "hattal'emkān",
+    "ru": "по мере возможности"
+  },
+  {
+    "dari": "ذوالفقار",
+    "translit": "Zolfeqār",
+    "ru": "Зульфикар"
+  },
+  {
+    "dari": "مع الوصف",
+    "translit": "ma'alwasf",
+    "ru": "тем не менее"
+  },
+  {
+    "dari": "عندالمطلبه",
+    "translit": "'endalmotāleba",
+    "ru": "до востребования"
+  },
+  {
+    "dari": "علم",
+    "translit": "'elm",
+    "ru": "наука"
+  },
+  {
+    "dari": "علوم",
+    "translit": "'olum",
+    "ru": "науки"
+  },
+  {
+    "dari": "عالم",
+    "translit": "'ālem",
+    "ru": "учёный"
+  },
+  {
+    "dari": "علما",
+    "translit": "'olamā'",
+    "ru": "учёные"
+  },
+  {
+    "dari": "اعلام",
+    "translit": "e'lām",
+    "ru": "объявление"
+  },
+  {
+    "dari": "معلوم",
+    "translit": "ma'lum",
+    "ru": "известный"
+  },
+  {
+    "dari": "معلم",
+    "translit": "mo'allem",
+    "ru": "преподаватель"
+  },
+  {
+    "dari": "تعلیم",
+    "translit": "ta'lim",
+    "ru": "обучение"
+  },
+  {
+    "dari": "متعلم",
+    "translit": "mota'allem",
+    "ru": "учащийся"
+  },
+  {
+    "dari": "استعلام",
+    "translit": "este'lām",
+    "ru": "письмо с наведением справок"
+  },
+  {
+    "dari": "علایم",
+    "translit": "'alāyem",
+    "ru": "признаки"
+  },
+  {
+    "dari": "علامه",
+    "translit": "'alāma",
+    "ru": "признак; знак"
+  },
+  {
+    "dari": "علامت",
+    "translit": "'alāmat",
+    "ru": "признак; (опознавательный) знак"
+  },
+  {
+    "dari": "معلمه",
+    "translit": "mo'allema",
+    "ru": "преподавательница"
+  },
+  {
+    "dari": "متعلمه",
+    "translit": "mota'allema",
+    "ru": "учащаяся"
+  },
+  {
+    "dari": "قبل",
+    "translit": "qabl",
+    "ru": "прежний"
+  },
+  {
+    "dari": "قبول",
+    "translit": "qabul",
+    "ru": "принятие"
+  },
+  {
+    "dari": "قبیل",
+    "translit": "qabil",
+    "ru": "подобный"
+  },
+  {
+    "dari": "قابل",
+    "translit": "qābel",
+    "ru": "способный"
+  },
+  {
+    "dari": "اقبال",
+    "translit": "eqbāl",
+    "ru": "удача, счастье"
+  },
+  {
+    "dari": "مقبول",
+    "translit": "maqbul",
+    "ru": "приемлемый; красивый"
+  },
+  {
+    "dari": "مقابل",
+    "translit": "moqābel",
+    "ru": "противоположный"
+  },
+  {
+    "dari": "متقابل",
+    "translit": "motaqābel",
+    "ru": "взаимный"
+  },
+  {
+    "dari": "استقبال",
+    "translit": "esteqbāl",
+    "ru": "встреча"
+  },
+  {
+    "dari": "مستقبل",
+    "translit": "mostaqbal",
+    "ru": "будущий"
+  },
+  {
+    "dari": "قبایل",
+    "translit": "qabāyel",
+    "ru": "племена"
+  },
+  {
+    "dari": "قبله",
+    "translit": "qebla",
+    "ru": "кибла (направление к Мекке)"
+  },
+  {
+    "dari": "قابله",
+    "translit": "qābela",
+    "ru": "акушерка"
+  },
+  {
+    "dari": "قبیله",
+    "translit": "qabila",
+    "ru": "племя"
+  },
+  {
+    "dari": "مقابله",
+    "translit": "moqābela",
+    "ru": "сопоставление, противостояние"
+  },
+  {
+    "dari": "کاتب",
+    "translit": "kāteb",
+    "ru": "писарь букв. «пишущий»"
+  },
+  {
+    "dari": "مکتوب",
+    "translit": "maktub",
+    "ru": "письмо букв. «написанное»"
+  },
+  {
+    "dari": "آمر",
+    "translit": "āmer",
+    "ru": "начальник букв. «приказывающий»"
+  },
+  {
+    "dari": "مأمور",
+    "translit": "ma'mur",
+    "ru": "служащий букв. «тот, кому приказывают»"
+  },
+  {
+    "dari": "جالب",
+    "translit": "jāleb",
+    "ru": "интересный, привлекательный"
+  },
+  {
+    "dari": "مربوط",
+    "translit": "marbut",
+    "ru": "связанный (с чем-л.)"
+  },
+  {
+    "dari": "عاید",
+    "translit": "'āyed",
+    "ru": "доход"
+  },
+  {
+    "dari": "محصول",
+    "translit": "mahsul",
+    "ru": "продукт"
+  },
+  {
+    "dari": "معلومات",
+    "translit": "ma'lumāt",
+    "ru": "сведения, данные"
+  },
+  {
+    "dari": "مطبوع",
+    "translit": "matbu'",
+    "ru": "напечатанный"
+  },
+  {
+    "dari": "مطبوعات",
+    "translit": "matbu'āt",
+    "ru": "пресса"
+  },
+  {
+    "dari": "توزیع",
+    "translit": "tawzi'",
+    "ru": "распределение, раздача"
+  },
+  {
+    "dari": "تکمیل",
+    "translit": "takmil",
+    "ru": "завершение"
+  },
+  {
+    "dari": "توسعه",
+    "translit": "tawse'a",
+    "ru": "расширение"
+  },
+  {
+    "dari": "تجربه",
+    "translit": "tajroba",
+    "ru": "опыт"
+  },
+  {
+    "dari": "محصل",
+    "translit": "mohassel",
+    "ru": "студент"
+  },
+  {
+    "dari": "مؤسس",
+    "translit": "mo'asses",
+    "ru": "основатель"
+  },
+  {
+    "dari": "مروج",
+    "translit": "morawwaj",
+    "ru": "распространённый"
+  },
+  {
+    "dari": "مفصل",
+    "translit": "mofassal",
+    "ru": "подробный"
+  },
+  {
+    "dari": "مؤسسه",
+    "translit": "mo'assasa",
+    "ru": "учреждение"
+  },
+  {
+    "dari": "مصوبه",
+    "translit": "mosawwaba",
+    "ru": "постановление"
+  },
+  {
+    "dari": "مقدمه",
+    "translit": "moqaddama",
+    "ru": "предисловие"
+  },
+  {
+    "dari": "مجسمه",
+    "translit": "mojassama",
+    "ru": "скульптура"
+  },
+  {
+    "dari": "تجلیل",
+    "translit": "tajlil",
+    "ru": "празднование, торжество"
+  },
+  {
+    "dari": "مجلل",
+    "translit": "mojallal",
+    "ru": "торжественный"
+  },
+  {
+    "dari": "مؤلف",
+    "translit": "mo'allef",
+    "ru": "автор"
+  },
+  {
+    "dari": "تألیف",
+    "translit": "ta'lif",
+    "ru": "сочинение"
+  },
+  {
+    "dari": "مبلغ",
+    "translit": "mablağ",
+    "ru": "сумма"
+  },
+  {
+    "dari": "مبلغ",
+    "translit": "moballeğ",
+    "ru": "агитатор"
+  },
+  {
+    "dari": "مرکب",
+    "translit": "markab",
+    "ru": "верховое животное, осёл"
+  },
+  {
+    "dari": "مرکب",
+    "translit": "morakkab",
+    "ru": "состоящий (из чего-л.)"
+  },
+  {
+    "dari": "مسوده",
+    "translit": "maswada",
+    "ru": "черновик, проект"
+  },
+  {
+    "dari": "مشاهده",
+    "translit": "mošāheda",
+    "ru": "наблюдение, созерцание"
+  },
+  {
+    "dari": "مقاومت",
+    "translit": "moqāwemat",
+    "ru": "сопротивление"
+  },
+  {
+    "dari": "مصادف",
+    "translit": "mosādef",
+    "ru": "совпадающий"
+  },
+  {
+    "dari": "مخاطب",
+    "translit": "moxātab",
+    "ru": "тот, к кому обращаются"
+  },
+  {
+    "dari": "مسابقه",
+    "translit": "mosābeqa",
+    "ru": "соревнование"
+  },
+  {
+    "dari": "مناسبات",
+    "translit": "monāsebāt",
+    "ru": "отношения"
+  },
+  {
+    "dari": "مطابق",
+    "translit": "motābeq",
+    "ru": "соответствующий"
+  },
+  {
+    "dari": "مزارع",
+    "translit": "mozāre'",
+    "ru": "землепашец (редко)"
+  },
+  {
+    "dari": "مزارع",
+    "translit": "mazāre'",
+    "ru": "поля"
+  },
+  {
+    "dari": "اصلاح",
+    "translit": "eslāh",
+    "ru": "исправление, преобразование"
+  },
+  {
+    "dari": "امکان",
+    "translit": "emkān",
+    "ru": "возможность"
+  },
+  {
+    "dari": "مثمر",
+    "translit": "mosmer",
+    "ru": "плодотворный"
+  },
+  {
+    "dari": "مبهم",
+    "translit": "mobham",
+    "ru": "неясный, неразборчивый"
+  },
+  {
+    "dari": "اعزام",
+    "translit": "e'zām",
+    "ru": "отправление (кого-л.)"
+  },
+  {
+    "dari": "اعمال",
+    "translit": "e'māl",
+    "ru": "употребление"
+  },
+  {
+    "dari": "اعمال",
+    "translit": "a'māl",
+    "ru": "действия"
+  },
+  {
+    "dari": "مسلم",
+    "translit": "moslem",
+    "ru": "мусульманин"
+  },
+  {
+    "dari": "مسلم",
+    "translit": "mosallam",
+    "ru": "несомненный, бесспорный"
+  },
+  {
+    "dari": "محکم",
+    "translit": "mahkam",
+    "ru": "твёрдый, прочный"
+  },
+  {
+    "dari": "مثبت",
+    "translit": "mosbat",
+    "ru": "положительный"
+  },
+  {
+    "dari": "مهلت",
+    "translit": "mohlat",
+    "ru": "отсрочка"
   }
 ] };
   textbook2TaskCollections.push(textbook2TaskCollection5);
